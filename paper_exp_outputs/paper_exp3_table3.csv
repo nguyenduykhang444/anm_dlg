@@ -1,0 +1,19 @@
+group,defense,mse,psnr,ssim,grad_cos
+Baseline,original,3e-06,54.76,1.0,1.0
+(a) Gaussian Noise (Phương sai),gaussian-1e-4,0.074785,11.26,0.404,0.9998
+(a) Gaussian Noise (Phương sai),gaussian-1e-3,0.119258,9.24,0.305,0.9957
+(a) Gaussian Noise (Phương sai),gaussian-1e-2,0.158537,8.0,0.237,0.9579
+(a) Gaussian Noise (Phương sai),gaussian-1e-1,0.189828,7.22,0.182,0.725
+(b) Laplacian Noise (Phương sai),laplacian-1e-4,0.072497,11.4,0.41,0.9998
+(b) Laplacian Noise (Phương sai),laplacian-1e-3,0.122491,9.12,0.295,0.9957
+(b) Laplacian Noise (Phương sai),laplacian-1e-2,0.163215,7.87,0.231,0.958
+(b) Laplacian Noise (Phương sai),laplacian-1e-1,0.20734,6.83,0.167,0.7259
+(c) Low-Precision (FP16 / BF16 / Int8),IEEE-fp16,0.00186,27.3,0.955,1.0002
+(c) Low-Precision (FP16 / BF16 / Int8),bfloat16,0.040019,13.98,0.543,1.0002
+(c) Low-Precision (FP16 / BF16 / Int8),Int8,0.127841,8.93,0.295,0.9985
+(d) Gradient Pruning,prune-1%,0.00012,39.22,0.997,1.0002
+(d) Gradient Pruning,prune-10%,0.034123,14.67,0.575,1.0002
+(d) Gradient Pruning,prune-20%,0.077565,11.1,0.399,0.9998
+(d) Gradient Pruning,prune-30%,0.1145,9.41,0.313,0.999
+(d) Gradient Pruning,prune-50%,0.166904,7.78,0.238,0.9947
+(d) Gradient Pruning,prune-70%,0.219826,6.58,0.203,0.9843
