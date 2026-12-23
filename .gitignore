@@ -1,14 +1,34 @@
+# Môi trường ảo & biến môi trường
 .env
 .env.*
-.evn
 .venv/
 venv/
 env/
+
+# Dữ liệu tải về & tệp nén
 data/
+datasets/
 .torch/
 *.tar.gz
+*.tgz
+*.gz
 *.zip
+*.mat
+*.bin
+*.pt
+*.pth
+
+# Kết quả đầu ra (xóa dòng dưới nếu bạn muốn đẩy ảnh/CSV kết quả lên GitHub)
+paper_exp_outputs/
+
+# Python & Notebook cache
 __pycache__/
-*.pyc
+*.py[cod]
 .ipynb_checkpoints/
+
+# Hệ điều hành & IDE
 .DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
