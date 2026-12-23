@@ -32,8 +32,8 @@ Mở **Terminal** tại thư mục chứa mã nguồn và chạy lần lượt:
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-pip install --upgrade pip
-pip install -r requirements.txt
+pip3 install --upgrade pip
+pip3 install -r requirements.txt
 ```
 
 Chạy từng thực nghiệm (thêm `--open` để tự động mở ảnh kết quả sau khi chạy xong):
@@ -46,10 +46,10 @@ python3 exp1_claim1.py --open
 python3 exp2_claim2.py --open
 
 # Claim 3 (Thêm --fast để chạy nhanh trên CPU Mac với ResNet-20, 60 lần lặp)
-python3 exp3_claim3.py --fast --open
+python3 exp3_claim3.py --open
 
 # Phần mở rộng của nhóm (ResNet-20, phòng thủ khi gửi gradient ∇W)
-python3 exp4_extension.py --fast --open
+python3 exp4_extension.py --open
 ```
 
 ## 4. Hướng dẫn cài đặt & chạy trên Windows
