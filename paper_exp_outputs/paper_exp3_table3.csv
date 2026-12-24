@@ -1,19 +1,19 @@
 group,defense,mse,psnr,ssim,grad_cos
-Baseline,original,3e-06,54.76,1.0,1.0
-(a) Gaussian Noise (Phương sai),gaussian-1e-4,0.074785,11.26,0.404,0.9998
-(a) Gaussian Noise (Phương sai),gaussian-1e-3,0.119258,9.24,0.305,0.9957
-(a) Gaussian Noise (Phương sai),gaussian-1e-2,0.158537,8.0,0.237,0.9579
-(a) Gaussian Noise (Phương sai),gaussian-1e-1,0.189828,7.22,0.182,0.725
-(b) Laplacian Noise (Phương sai),laplacian-1e-4,0.072497,11.4,0.41,0.9998
-(b) Laplacian Noise (Phương sai),laplacian-1e-3,0.122491,9.12,0.295,0.9957
-(b) Laplacian Noise (Phương sai),laplacian-1e-2,0.163215,7.87,0.231,0.958
-(b) Laplacian Noise (Phương sai),laplacian-1e-1,0.20734,6.83,0.167,0.7259
-(c) Low-Precision (FP16 / BF16 / Int8),IEEE-fp16,0.00186,27.3,0.955,1.0002
-(c) Low-Precision (FP16 / BF16 / Int8),bfloat16,0.040019,13.98,0.543,1.0002
-(c) Low-Precision (FP16 / BF16 / Int8),Int8,0.127841,8.93,0.295,0.9985
-(d) Gradient Pruning,prune-1%,0.00012,39.22,0.997,1.0002
-(d) Gradient Pruning,prune-10%,0.034123,14.67,0.575,1.0002
-(d) Gradient Pruning,prune-20%,0.077565,11.1,0.399,0.9998
-(d) Gradient Pruning,prune-30%,0.1145,9.41,0.313,0.999
-(d) Gradient Pruning,prune-50%,0.166904,7.78,0.238,0.9947
-(d) Gradient Pruning,prune-70%,0.219826,6.58,0.203,0.9843
+Baseline,original,6e-06,52.16,1.0,1.0
+(a) Gaussian Noise (Phương sai),gaussian-1e-4,0.092811,10.32,0.347,0.9998
+(a) Gaussian Noise (Phương sai),gaussian-1e-3,0.138803,8.58,0.253,0.9958
+(a) Gaussian Noise (Phương sai),gaussian-1e-2,0.176716,7.53,0.177,0.958
+(a) Gaussian Noise (Phương sai),gaussian-1e-1,0.219803,6.58,0.101,0.7253
+(b) Laplacian Noise (Phương sai),laplacian-1e-4,0.092754,10.33,0.35,0.9998
+(b) Laplacian Noise (Phương sai),laplacian-1e-3,0.137975,8.6,0.264,0.9958
+(b) Laplacian Noise (Phương sai),laplacian-1e-2,0.177252,7.51,0.198,0.9579
+(b) Laplacian Noise (Phương sai),laplacian-1e-1,0.150563,8.22,0.169,0.7249
+(c) Low-Precision (FP16 / BF16 / Int8),IEEE-fp16,0.006788,21.68,0.861,1.0003
+(c) Low-Precision (FP16 / BF16 / Int8),bfloat16,0.078232,11.07,0.386,1.0003
+(c) Low-Precision (FP16 / BF16 / Int8),Int8,0.019207,17.17,0.662,0.9988
+(d) Gradient Pruning,prune-1%,6.6e-05,41.81,0.998,1.0003
+(d) Gradient Pruning,prune-10%,0.026067,15.84,0.633,1.0002
+(d) Gradient Pruning,prune-20%,0.064905,11.88,0.431,1.0001
+(d) Gradient Pruning,prune-30%,0.106827,9.71,0.32,0.9998
+(d) Gradient Pruning,prune-50%,0.154279,8.12,0.23,0.9981
+(d) Gradient Pruning,prune-70%,0.18837,7.25,0.194,0.9928

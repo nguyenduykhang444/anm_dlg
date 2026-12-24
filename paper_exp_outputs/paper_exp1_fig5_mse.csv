@@ -1,5 +1,5 @@
 dataset,sample,model,iters,elapsed_s,mse,paper_mse,psnr,ssim,label_match
-MNIST,Chữ số 5,resnet56,120,164.73,0.000512,0.0038,32.91,0.996,True
-CIFAR-100,oak_tree (#27),resnet56,120,178.29,0.000156,0.0069,38.07,0.996,True
-SVHN (fallback),CIFAR-100 #36,resnet56,120,146.06,6e-05,0.0051,42.25,0.999,True
-LFW (fallback),Khuôn mặt CIFAR-100 #77,resnet56,120,235.38,0.000388,0.0055,34.12,0.987,True
+MNIST,Chữ số 5,resnet56,120,166.19,0.000512,0.0038,32.91,0.996,True
+CIFAR-100,oak_tree (#27),resnet56,120,176.18,0.000156,0.0069,38.07,0.996,True
+SVHN,Số 9 (#1),resnet56,120,141.97,7.9e-05,0.0051,41.0,0.993,True
+LFW (fallback),Khuôn mặt CIFAR-100 #77,resnet56,120,231.25,0.000388,0.0055,34.12,0.987,True

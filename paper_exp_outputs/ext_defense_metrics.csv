@@ -1,7 +1,0 @@
-name,mse,psnr,ssim,grad_cos
-Không phòng thủ (Gốc),3e-06,54.76,1.0,1.0002
-Gaussian 1e-2 (Bài báo gốc),0.158537,8.0,0.237,0.9579
-Int8 (Bài báo gốc),0.127841,8.93,0.295,0.9985
-[MR1] Nhiễu ảnh đầu vào (σ=0.08),0.00619,22.08,0.872,1.0002
-[MR2] Bảo vệ lớp nông Conv1,0.111956,9.51,0.31,0.9995
-[MR3] Phòng thủ lai Hybrid ∇W,0.172897,7.62,0.048,0.4014
