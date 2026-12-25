@@ -35,7 +35,7 @@ def run_exp1(
 ):
     print(f"\n=== THỰC NGHIỆM 1 (Claim 1) — {model_name.upper()} trên 4 bộ dữ liệu ===")
     samples = load_paper_fig3_samples(cifar_dst)
-    snaps = tuple(sorted(set([0, max(1, iters // 10), max(2, iters // 4), max(3, iters // 2), iters])))
+    snaps = tuple(sorted(set([0, min(iters, max(1, iters // 10)), min(iters, max(1, iters // 4)), min(iters, max(1, iters // 2)), iters])))
 
     fig3, axes3 = plt.subplots(len(samples), len(snaps) + 1, figsize=(12.6, 8.2), dpi=170)
     csv_rows = []
@@ -144,7 +144,7 @@ def main():
     parser.add_argument("--fast", action="store_true")
     parser.add_argument("--no-stride", action="store_true")
     parser.add_argument("--device", choices=["auto", "cuda", "mps", "cpu"], default="auto")
-    parser.add_argument("--iters", type=int, default=0)
+    parser.add_argument("-i", "--iters", type=int, default=0)
     parser.add_argument("--lbfgs-max-iter", type=int, default=20)
     parser.add_argument("--seed", type=int, default=1234)
     parser.add_argument("--no-strong-wolfe", action="store_true")

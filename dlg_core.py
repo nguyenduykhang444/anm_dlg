@@ -569,7 +569,14 @@ def run_dlg_paper(
         if it in snapshots:
             saved_snaps[it], _ = get_current_batch()
 
-        if log_every > 0 and (it % log_every == 0 or it == 1):
+        should_stop = (
+            stop_layer_rel > 0.0
+            and last_mean_rel < stop_layer_rel
+            and last_conv1_rel < stop_layer_rel * 10.0
+            and (not snapshots or it >= max(snapshots))
+        )
+
+        if log_every > 0 and (it % log_every == 0 or it == 1 or it == iters or should_stop):
             cur_x, _ = get_current_batch()
             el = time.perf_counter() - t0
             if gt_for_log is not None:
@@ -579,12 +586,7 @@ def run_dlg_paper(
                     flush=True,
                 )
 
-        if (
-            stop_layer_rel > 0.0
-            and last_mean_rel < stop_layer_rel
-            and last_conv1_rel < stop_layer_rel * 10.0
-            and (not snapshots or it >= max(snapshots))
-        ):
+        if should_stop:
             break
 
     cur_x, cur_y = get_current_batch()

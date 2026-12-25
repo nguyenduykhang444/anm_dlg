@@ -192,7 +192,7 @@ def main():
     parser.add_argument("--fast", action="store_true")
     parser.add_argument("--no-stride", action="store_true")
     parser.add_argument("--device", choices=["auto", "cuda", "mps", "cpu"], default="auto")
-    parser.add_argument("--iters", type=int, default=0)
+    parser.add_argument("-i", "--iters", type=int, default=0)
     parser.add_argument("--lbfgs-max-iter", type=int, default=20)
     parser.add_argument("--seed", type=int, default=1234)
     parser.add_argument("--no-strong-wolfe", action="store_true")

@@ -33,6 +33,8 @@ def run_exp2(
     full_paper: bool,
     use_sw: bool,
     auto_open: bool,
+    iters: int = 0,
+    fast: bool = False,
 ):
     print(f"\n=== THỰC NGHIỆM 2 (Claim 2) — {model_name.upper()} trên CIFAR-100 ===")
     fig6_imgs, fig6_lbls = [], []
@@ -41,8 +43,12 @@ def run_exp2(
         fig6_imgs.append(im)
         fig6_lbls.append(y)
 
-    if full_paper:
+    if iters > 0:
+        plan = [(1, iters), (2, iters), (4, iters), (8, iters)]
+    elif full_paper:
         plan = [(1, 270), (2, 602), (4, 1173), (8, 2711)]
+    elif fast:
+        plan = [(1, 25), (2, 40), (4, 60), (8, 80)]
     else:
         plan = [(1, 50), (2, 80), (4, 120), (8, 160)]
 
@@ -143,6 +149,8 @@ def main():
     parser.add_argument("--no-stride", action="store_true")
     parser.add_argument("--batch-mode", choices=["joint", "seq"], default="joint")
     parser.add_argument("--device", choices=["auto", "cuda", "mps", "cpu"], default="auto")
+    parser.add_argument("-i", "--iters", type=int, default=0)
+    parser.add_argument("--fast", action="store_true")
     parser.add_argument("--lbfgs-max-iter", type=int, default=20)
     parser.add_argument("--full-paper", action="store_true")
     parser.add_argument("--seed", type=int, default=1234)
@@ -156,6 +164,7 @@ def main():
     run_exp2(
         cifar_dst, args.model, args.no_stride, device, args.batch_mode,
         args.seed, args.lbfgs_max_iter, args.full_paper, not args.no_strong_wolfe, args.open,
+        iters=args.iters, fast=args.fast,
     )
 
 

@@ -1,10 +1,10 @@
 group,defense,mse,psnr,ssim,grad_cos
-Baseline,original,6e-06,52.16,1.0,1.0
+Baseline,original,6e-06,52.12,1.0,1.0
 (a) Gaussian Noise (Phương sai),gaussian-1e-4,0.092811,10.32,0.347,0.9998
 (a) Gaussian Noise (Phương sai),gaussian-1e-3,0.138803,8.58,0.253,0.9958
 (a) Gaussian Noise (Phương sai),gaussian-1e-2,0.176716,7.53,0.177,0.958
 (a) Gaussian Noise (Phương sai),gaussian-1e-1,0.219803,6.58,0.101,0.7253
-(b) Laplacian Noise (Phương sai),laplacian-1e-4,0.092754,10.33,0.35,0.9998
+(b) Laplacian Noise (Phương sai),laplacian-1e-4,0.092988,10.32,0.349,0.9998
 (b) Laplacian Noise (Phương sai),laplacian-1e-3,0.137975,8.6,0.264,0.9958
 (b) Laplacian Noise (Phương sai),laplacian-1e-2,0.177252,7.51,0.198,0.9579
 (b) Laplacian Noise (Phương sai),laplacian-1e-1,0.150563,8.22,0.169,0.7249
