@@ -1,4 +1,4 @@
-# Deep Leakage from Gradients (DLG) — Thực nghiệm NeurIPS 2019 & Mở rộng PowerSGD ($r = 1$)
+# Deep Leakage from Gradients (DLG) — Mở rộng phân rã ma trận ($r = 1$)
 
 Mã nguồn kiểm chứng thực nghiệm 3 tuyên bố cốt lõi (Claims 1–3) của bài báo **Zhu, L., Liu, Z., & Han, S. (2019), *Deep Leakage from Gradients* (NeurIPS 2019)** và phần mở rộng tối ưu gradient $\nabla W$ bằng **phân rã ma trận hạng 1 ($r = 1$)**.
 
@@ -47,16 +47,16 @@ Chạy từng thực nghiệm (thêm `--open` để tự động mở ảnh kế
 
 ```bash
 # Claim 1 (ResNet-56)
-python3 exp1_claim1.py --open --iter 20
+python3 exp1_claim1.py --open
 
 # Claim 2 (ResNet-20, BS = 1 -> 8)
-python3 exp2_claim2.py --open --iter 20
+python3 exp2_claim2.py --open
 
 # Claim 3 (ResNet-20)
-python3 exp3_claim3.py --open --iter 20
+python3 exp3_claim3.py --open
 
 # Phần mở rộng dùng phân rã ma trận (r = 1) trên ResNet-20
-python3 exp4_extension.py --ope --iter 20
+python3 exp4_extension.py --open
 ```
 
 *(Trên Mac Apple Silicon, chế độ `--device auto` mặc định dùng CPU đa nhân vì đạo hàm bậc hai `create_graph=True` của DLG trên PyTorch MPS chưa được hỗ trợ đầy đủ. Bạn vẫn có thể thử nghiệm MPS bằng cờ `--device mps`.)*
